@@ -1,6 +1,6 @@
 # Calix Kernel 0.5.0-dev
 
-Calix is a modular x86-64 UEFI kernel prototype with a FreeBSD-inspired architecture. Calix and CLIX distributions share its kernel-facing interfaces. Multitask is an optional graphics/windowing subsystem; the generic kernel does not load it automatically.
+Calix is a modular x86-64 UEFI kernel prototype with a FreeBSD-inspired architecture. Calix/CLIX distributions share its kernel-facing interfaces. Multitask is an optional graphics/windowing subsystem; the generic kernel does not load it automatically.
 
 ## What's new in 0.5.0-dev
 
